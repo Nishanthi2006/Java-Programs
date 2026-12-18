@@ -14,7 +14,7 @@ public class Parallelogram {
             }
 
             System.out.println();
-        }
+		}
 		// TODO Auto-generated method stub
 
 	}

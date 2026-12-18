@@ -1,35 +1,38 @@
 package Loops;
+import java.util.*;
 
 public class Diamond {
 
-	public static void main(String[] args) {
-		for(int i = 1; i <= 4; i++) {
+    public static void main(String[] args) {
 
-            for(int j = 1; j <= 4-i; j++) {
+        int n = 5;
+
+        // Upper part
+        for(int i = 1; i <= n; i++) {
+
+            for(int j = 1; j <= n-i; j++) {
                 System.out.print("  ");
             }
 
-            for(int j = 1; j <= 2*i-1; j++) {
+            for(int k = 1; k <= 2*i-1; k++) {
                 System.out.print("* ");
             }
 
             System.out.println();
         }
 
-        for(int i = 3; i >= 1; i--) {
+        // Lower part
+        for(int i = n-1; i >= 1; i--) {
 
-            for(int j = 1; j <= 4-i; j++) {
+            for(int j = 1; j <= n-i; j++) {
                 System.out.print("  ");
             }
 
-            for(int j = 1; j <= 2*i-1; j++) {
+            for(int k = 1; k <= 2*i-1; k++) {
                 System.out.print("* ");
             }
 
             System.out.println();
         }
-		// TODO Auto-generated method stub
-
-	}
-
+    }
 }
