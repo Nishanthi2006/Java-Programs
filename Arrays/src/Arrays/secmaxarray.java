@@ -1,0 +1,20 @@
+package Arrays;
+
+public class secmaxarray {
+	public static void main(String[] args) {
+		int arr[]= {10,50,20,80,40};
+		int max=arr[0];
+		int second=arr[0];
+		for(int i=1; i<arr.length; i++) {
+			if(arr[i]>max) {
+				second=max;
+				max=arr[i];
+			}else if(arr[i]>second && arr[i]!=max) {
+				second=arr[i];
+			}
+		}
+		System.out.println(second);
+		
+	}
+
+}
