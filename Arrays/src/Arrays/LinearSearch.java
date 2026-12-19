@@ -13,8 +13,6 @@ public class LinearSearch {
             }
         }
         System.out.println("Index: " + index);
-		// TODO Auto-generated method stub
-
 	}
 
 }

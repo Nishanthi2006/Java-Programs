@@ -3,9 +3,20 @@ import java.util.*;
 public class Descending {
 
 	public static void main(String[] args) {
-		Integer[] a = {5, 2, 8, 1, 3};
-        Arrays.sort(a, Collections.reverseOrder());
-        System.out.println(Arrays.toString(a));
+		int arr[]= {50,10,40,20,30};
+		for(int i=0;i<arr.length;i++) {
+			for(int j=i+1;j<arr.length;j++) {
+				if(arr[i]<arr[j]) {
+					int temp=arr[i];
+					arr[i]=arr[j];
+					arr[j]=temp;
+				}
+			}
+		}
+        System.out.println("Descending Order:");
+        for(int i=0; i<arr.length;i++) {
+        	System.out.print(arr[i]+" ");
+        }
 		// TODO Auto-generated method stub
 
 	}
